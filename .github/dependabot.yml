@@ -19,3 +19,7 @@ updates:
       time: "06:30"
       timezone: "Europe/London"
     open-pull-requests-limit: 5
+    groups:
+      codeql-steps:
+        patterns:
+          - "github/codeql-action*"
